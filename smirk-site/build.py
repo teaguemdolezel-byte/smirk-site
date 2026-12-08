@@ -585,6 +585,11 @@ def main():
     open(os.path.join(DIST, 'tools', 'index.html'), 'w', encoding='utf-8').write(tools_index(tools))
     for t in tools:
         open(os.path.join(DIST, 'tools', t['slug'] + '.html'), 'w', encoding='utf-8').write(t['html'])
+    # unlisted pages: reachable by link only, kept out of the sitemap and blocked in robots.txt
+    pdir = os.path.join(ROOT, 'src', 'p')
+    if os.path.isdir(pdir):
+        os.makedirs(os.path.join(DIST, 'p'), exist_ok=True)
+        for f in os.listdir(pdir): shutil.copy(os.path.join(pdir, f), os.path.join(DIST, 'p', f))
     today = datetime.date.today().isoformat()
     urls = [('/', today), ('/proof', today), ('/work-together', today), ('/thinking', today)] + ([] if TOOLS_DRAFT else [('/tools', today)] + [('/tools/' + t['slug'], today) for t in tools]) + [(f'/thinking/{n["slug"]}', n['date'].isoformat()) for n in notes if not n['draft']]
     open(os.path.join(DIST, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
