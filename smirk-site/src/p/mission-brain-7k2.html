@@ -61,7 +61,8 @@ p+p{margin-top:14px}
 .lock svg{width:46px;height:auto}
 .wm{font:600 30px/1 "Inter Tight",Archivo,sans-serif;letter-spacing:-.06em}
 .hero .label{color:rgba(242,240,235,.75)}
-.hero h1{font-weight:500;font-size:clamp(46px,7.4vw,124px);line-height:.92;letter-spacing:-.045em;margin:clamp(48px,7vw,96px) 0 0;max-width:12em;position:relative}
+.hero .prop{display:block;margin-top:clamp(48px,7vw,96px);font-size:13px;color:rgba(242,240,235,.85);position:relative}
+.hero h1{margin-top:18px!important;font-weight:500;font-size:clamp(46px,7.4vw,124px);line-height:.92;letter-spacing:-.045em;margin:clamp(48px,7vw,96px) 0 0;max-width:12em;position:relative}
 .hero h1 .dim{color:var(--dimc);display:block}
 .circ{position:relative;display:inline-block}
 .circ svg{position:absolute;left:-8%;top:-14%;width:116%;height:130%;overflow:visible;pointer-events:none}
@@ -116,7 +117,7 @@ p+p{margin-top:14px}
 .cband .stmt span{color:var(--dimc);display:block}
 .cband p{color:rgba(242,240,235,.88);max-width:36em;margin-top:28px;font-size:19px;line-height:1.5}
 footer{background:var(--ink);color:var(--cream)}
-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .wrap{display:block}
 footer .label{color:rgba(242,240,235,.7)}
 
 @media(max-width:900px){.two,.hero-foot,.opts.three{grid-template-columns:1fr}.row{grid-template-columns:70px minmax(0,1fr)}.row>:nth-child(3){grid-column:2}.num{font-size:44px}.same,.opts{grid-template-columns:1fr}.same div+div,.opts div+div{padding-left:0;border-left:0;border-top:1px solid var(--hair)}.opts div+div{border-top-color:var(--haird)}}
@@ -137,13 +138,13 @@ footer .label{color:rgba(242,240,235,.7)}
 .close .top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,4vw,64px);align-items:end}
 .close .stmt{color:var(--cream);font-weight:500;font-size:clamp(42px,6.6vw,110px);line-height:.9;letter-spacing:-.05em;margin:0}
 .close .stmt span{color:rgba(242,240,235,.45);display:block}
-.close img{width:clamp(130px,16vw,210px);height:auto;display:block}
+.close img{width:clamp(130px,16vw,210px);height:auto;display:block;justify-self:end}
 .close .note{color:var(--lav);margin-top:18px}
 .close .meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:clamp(40px,6vw,72px);border-top:1.5px solid var(--cream);padding-top:22px}
 .close .meta .label{color:rgba(242,240,235,.6);display:block;margin-bottom:6px}
 .close .meta p,.close .meta a{color:var(--cream);font-size:16px;text-decoration:none}
 .close .meta a:hover{color:var(--lav)}
-.close .bot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:40px}
+.close .bot{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:40px}
 .close .bot .label{color:rgba(242,240,235,.6)}
 @media(max-width:900px){.inv,.close .top{grid-template-columns:1fr}.close .meta{grid-template-columns:1fr}}
 </style>
@@ -155,8 +156,8 @@ footer .label{color:rgba(242,240,235,.7)}
   <div class="wrap">
     <div class="brand">
       <span class="lock" aria-label="smirk"><svg viewBox="10 10 54 22" aria-hidden="true"><rect x="10" y="26" width="6" height="6" fill="#F2F0EB"/><rect x="18" y="26" width="6" height="6" fill="#F2F0EB"/><rect x="26" y="26" width="6" height="6" fill="#F2F0EB"/><rect x="34" y="26" width="6" height="6" fill="#F2F0EB"/><rect x="42" y="26" width="6" height="6" fill="#F2F0EB"/><rect x="50" y="18" width="6" height="6" fill="#F2F0EB"/><rect x="58" y="10" width="6" height="6" fill="#8EA0FF"/></svg><span class="wm">smirk</span></span>
-      <span class="label">A proposal for mission:BRAIN · 2027</span>
-    </div>
+      </div>
+    <span class="label prop">A proposal for mission:BRAIN · 2027</span>
     <h1>Build the <span class="circ">foundation.<svg viewBox="-6 -6 412 132" preserveAspectRatio="none" aria-hidden="true"><path d="M200 8 C80 2 10 26 10 62 C10 100 110 116 220 112 C330 108 396 86 390 52 C384 20 300 4 190 12"/></svg></span><span class="dim">Then grow on it.</span></h1>
     <div class="hero-foot">
       <p class="lede">mission:BRAIN and its chapters already do remarkable work. The next step is the foundation underneath it: the systems, tools and education that help that work grow and reach more lives.</p>
